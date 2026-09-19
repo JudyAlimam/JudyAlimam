@@ -1,4 +1,4 @@
-# Hi, I'm Judy 👋
+# Hi, I'm Judy 
 
 I'm a final-year Computer Science student at Effat University, specializing in Artificial Intelligence and working toward a career as an AI Engineer.
 
