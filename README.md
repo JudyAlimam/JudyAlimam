@@ -2,9 +2,7 @@
 <h3 align="center">AI & Machine Learning · Final-year Computer Science (AI) student at Effat University, Jeddah</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/judy-al-imam-727615269/"><img src="https://img.shields.io/badge/LinkedIn-Judy%20Al%20Imam-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Focus-Trustworthy%20AI%20for%20Health-6f4e7c" alt="Focus">
-  <img src="https://img.shields.io/badge/Graduating-2027-2D1F3A" alt="Graduating 2027">
+  <a href="https://www.linkedin.com/in/judy-al-imam-727615269/">LinkedIn</a> · Focus: trustworthy AI for health · Graduating 2027
 </p>
 
 I build machine learning systems for **women's health, neurology and sustainability**, and I care about models that stay **honest and reliable** when real-world data gets messy: imbalanced, noisy, shifted or incomplete.
