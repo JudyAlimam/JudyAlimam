@@ -2,7 +2,7 @@
 
 **AI & Machine Learning · B.Sc. Computer Science (AI), Effat University · Class of 2027**
 
-[LinkedIn](https://www.linkedin.com/in/judy-al-imam-727615269/) · Jeddah, Saudi Arabia
+[LinkedIn](https://www.linkedin.com/in/judyalimam/) · Jeddah, Saudi Arabia
 
 I design and build machine learning systems end to end, from data analysis and modelling to evaluation and deployment-ready prototypes. My work spans deep learning, computer vision, efficient on-device models and data science, with a focus on models that stay **reliable under real-world conditions**: imbalanced, noisy, shifted or incomplete data.
 
