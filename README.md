@@ -22,6 +22,7 @@ I design and build machine learning systems end to end, from data analysis and m
 | **[LABEEB](https://github.com/JudyAlimam/LABEEB)**<br><sub>Deep learning</sub> | A small distilled LSTM predicts desalination output and calls a larger LSTM only when **MC Dropout uncertainty** is high. Profiles MACs and CPU latency for edge use. | PyTorch, LSTM, knowledge distillation |
 | **[Preeclampsia Risk Prediction](https://github.com/JudyAlimam/preeclampsia-risk-prediction)**<br><sub>Machine learning</sub> | 8 models on 3 maternal-health datasets, stress-tested under imbalance, label noise and drift. **0.951 AUC, 84.7% accuracy.** Presented at LTIC 2026. | scikit-learn, XGBoost, SMOTE |
 | **[EEG Seizure Detection](https://github.com/JudyAlimam/eeg-seizure-detection)**<br><sub>Data science · paper</sub> | EEG signal analysis and classification. **SVM: 97.8% accuracy, 98% seizure recall.** | Python, scikit-learn |
+| **[BADIRA Voice](https://github.com/JudyAlimam/badira-voice)**<br><sub>NLP · paper</sub> | Turns spoken or written clinical notes into a structured risk profile, a missing-information list and a summary. Negation, family and timing rules vs weak supervision. **95.3% field accuracy, 0.988 missing-info recall.** [Live speech prototype](https://badiravoice.netlify.app). | Python, scikit-learn, NLP |
 | **[MoodCloset](https://github.com/JudyAlimam/moodcloset-ai)**<br><sub>Computer vision</sub> | Outfit recommender with a MobileNetV2 clothing classifier (**~87% accuracy**), K-Means colours, skin-undertone detection and mood. | TensorFlow, Keras, OpenCV |
 | **[Smart Wearable Seizure Monitoring](https://github.com/JudyAlimam/smart-wearable-seizure-monitoring)**<br><sub>Software engineering</sub> | AI wearable system design: architecture, UML, use cases and mobile UI. **Best Project, LTIC 2026.** | UML, system design |
 
@@ -44,6 +45,7 @@ I design and build machine learning systems end to end, from data analysis and m
 ## Research and writing
 
 - **Data-Driven Analysis of EEG Signals for Epileptic Seizure Detection**, with Dana Al Mounayer and Dr. Passent Elkafrawy · [paper](https://github.com/JudyAlimam/eeg-seizure-detection/blob/main/docs/eeg_seizure_detection_paper.pdf)
+- **BADIRA Voice: Clinical NLP for Preeclampsia Risk-Factor Extraction**, with Dana Al Mounayer and Dr. Passent Elkafrawy · [paper](https://github.com/JudyAlimam/badira-voice/blob/main/docs/BADIRA_Voice_Paper.pdf)
 - **Early Prediction of Preeclampsia Using Multi-Source Maternal Health Data**: conference poster, LTIC 2026 · [paper](https://github.com/JudyAlimam/preeclampsia-risk-prediction/blob/main/docs/preeclampsia_ml_report.pdf)
 - **The Carbon Footprint of AI: Mitigating the Environmental Impact of Data Centers**: systematic review of 15 sources (PRISMA 2020) · [paper](https://github.com/JudyAlimam/cs-coursework/blob/main/research/carbon-footprint-of-ai.pdf)
 - **Flexible and Low-Latency CPU Scheduling in Linux** (ghOSt, Shinjuku, BPFSched) · [paper](https://github.com/JudyAlimam/cs-coursework/blob/main/research/linux-cpu-scheduling-ghost-shinjuku-bpfsched.pdf)
